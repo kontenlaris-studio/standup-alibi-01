@@ -1,3 +1,15 @@
+<div align="center">
+  <img src="assets/logo.png?v=1" width="280" alt="standup-alibi-01 logo">
+
+  <p><em>One-line excuse for missing the morning standup — make.fun Standup Alibi Sprint ($2 in USDC)</em></p>
+
+  <p>
+    <img src="https://img.shields.io/badge/Python-0A1931?style=for-the-badge&labelColor=FF7A00&color=0A1931" alt="Python">
+    <img src="https://img.shields.io/badge/License-MIT-0A1931?style=for-the-badge&labelColor=FF7A00&color=0A1931" alt="License: MIT">
+    <img src="https://img.shields.io/badge/By-Kontenlaris%20Studio-0A1931?style=for-the-badge&labelColor=FF7A00&color=0A1931" alt="By Kontenlaris Studio">
+  </p>
+</div>
+
 # standup-alibi-01
 
 [![make.fun · u-lively-coyote-81-standup-alibi-sprint-7a5a6101](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101.svg)](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101?utm_source=github&utm_medium=readme&utm_campaign=u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
